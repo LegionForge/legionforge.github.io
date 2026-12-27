@@ -38,21 +38,20 @@ permalink: /ai-disclosure/
     <h2 class="section-title">What the tools do</h2>
     <ul>
       <li>
-        <strong><a href="https://claude.ai/">Claude</a> (Anthropic).</strong>
-        The main coding and writing assistant, used through Claude Code: code, tests,
-        documentation, site pages, and cross-repo maintenance such as CI fixes and dependency updates.
+        <strong><a href="https://claude.ai/">Claude</a> (Anthropic) and Codex (OpenAI).</strong>
+        The main assistants, used for brainstorming, research and development, project
+        management, verification and testing.
       </li>
       <li>
-        <strong><a href="https://chatgpt.com/">ChatGPT</a>, <a href="https://hermes-agent.nousresearch.com/">Hermes</a>,
-        <a href="https://row-bot.ai">RowBot</a>.</strong>
-        <em>[JP: describe what each is used for, e.g. second opinions, agent experiments, test subjects.]</em>
+        <strong><a href="https://row-bot.ai">RowBot</a>, <a href="https://hermes-agent.nousresearch.com/">Hermes</a>,
+        Paperclip and Herdr.</strong>
+        Used as work surfaces and as validation agents.
       </li>
       <li>
         <strong><a href="https://huggingface.co/Qwen">Qwen</a>, <a href="https://www.inceptionlabs.ai/">InceptionLabs</a>,
         <a href="https://www.cerebras.ai/">Cerebras</a>, <a href="https://openrouter.ai/">OpenRouter</a>.</strong>
-        Models and inference providers. LegionForge's own tooling, such as the
-        <a href="/hermes-tool-test-suite/">hermes-tool-test-suite</a>, is used to test how
-        reliably they call tools. <em>[JP: confirm which of these are used for building versus only for testing.]</em>
+        Minor contributors, used mostly for testing, including with LegionForge's own
+        <a href="/hermes-tool-test-suite/">hermes-tool-test-suite</a>.
       </li>
     </ul>
   </div>
@@ -61,13 +60,19 @@ permalink: /ai-disclosure/
 <section>
   <div class="container container-narrow">
     <p class="section-eyebrow">Human review</p>
-    <h2 class="section-title">How the work is checked</h2>
+    <h2 class="section-title">What JP does</h2>
     <ul>
-      <li>JP sets the direction and approves what is published.</li>
-      <li>Changes go through GitHub pull requests and the shared CI workflows in <a href="/dev-rig/">dev-rig</a>
-        (tests, linting, and security scanning) before they merge.</li>
-      <li><em>[JP: state the review you actually do, e.g. whether you read every diff, and which projects, if any, get less review.]</em></li>
+      <li>Provides the project vision.</li>
+      <li>Does continued UI/UX testing.</li>
+      <li>Spot-checks source code and security features.</li>
+      <li>Reviews and tests public postings and version releases before they go out.</li>
     </ul>
+    <p>
+      AI does the research and development, A/B testing, code reviews (with JP assisting),
+      red-teaming, documentation and public posting. Changes also go through GitHub pull
+      requests and the shared CI workflows in <a href="/dev-rig/">dev-rig</a> (tests,
+      linting, and security scanning).
+    </p>
     <p>
       AI-written code can be wrong in ways that look right. Treat LegionForge software like
       any other open-source software: read it, test it, and report problems.
@@ -78,9 +83,14 @@ permalink: /ai-disclosure/
 <section>
   <div class="container container-narrow">
     <p class="section-eyebrow">Limits</p>
-    <h2 class="section-title">What AI doesn't do</h2>
+    <h2 class="section-title">What stays human</h2>
+    <p>
+      AI is involved at nearly every step, so it is easier to say what stays with a person:
+    </p>
     <ul>
-      <li><em>[JP: list the boundaries that hold, e.g. images or logos not AI-generated, no AI-written security disclosures, no AI access to credentials or production systems. Only list what is true.]</em></li>
+      <li>JP sets the direction of the project.</li>
+      <!-- PROPOSED, awaiting JP's confirmation -->
+      <li><em>[Proposed, JP to confirm:]</em> Public postings and version releases are reviewed and tested by JP before they go out.</li>
     </ul>
   </div>
 </section>
