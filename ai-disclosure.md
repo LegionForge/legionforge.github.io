@@ -89,8 +89,7 @@ permalink: /ai-disclosure/
     </p>
     <ul>
       <li>JP sets the direction of the project.</li>
-      <!-- PROPOSED, awaiting JP's confirmation -->
-      <li><em>[Proposed, JP to confirm:]</em> Public postings and version releases are reviewed and tested by JP before they go out.</li>
+      <li>Public postings and version releases are reviewed and tested by JP before they go out.</li>
     </ul>
   </div>
 </section>
