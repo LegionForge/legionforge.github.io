@@ -10,6 +10,7 @@ description: >-
 permalink: /idn-analyzer/
 category: tool
 product_id: idn-analyzer
+archived: true
 repo: Intelligence-Delivery-Network-Request-Analyzer
 ---
 

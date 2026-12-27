@@ -10,6 +10,7 @@ description: >-
 permalink: /adhd-os/
 category: app
 product_id: adhd-os
+archived: true
 repo: ADHD-OS
 ---
 

@@ -9,6 +9,7 @@ description: >-
 permalink: /mcp-probe/
 category: tool
 product_id: mcp-probe
+archived: true
 repo: mcp-probe
 ---
 
