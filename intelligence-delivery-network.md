@@ -10,6 +10,7 @@ description: >-
 permalink: /intelligence-delivery-network/
 category: research
 product_id: intelligence-delivery-network
+archived: true
 repo: Intelligence-Delivery-Network
 ---
 

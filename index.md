@@ -14,7 +14,7 @@ permalink: /
     <p class="tagline">Built local-first, security-native, owned by you.</p>
     <p class="subtagline">Your memory, your agents, your rules.</p>
     <div class="cta-group">
-      <a class="btn btn-primary" href="/framework/">Explore the framework →</a>
+      <a class="btn btn-primary" href="/guardian/">Explore Guardian →</a>
       <a class="btn btn-secondary" href="https://docs.legionforge.org/">Read the docs</a>
     </div>
   </div>
@@ -74,22 +74,29 @@ permalink: /
 
 <section id="products">
   <div class="container">
-    <p class="section-eyebrow">The ecosystem</p>
-    <h2 class="section-title">Build with what fits</h2>
+    <p class="section-eyebrow">Focus</p>
+    <h2 class="section-title">What we're building now</h2>
     <p style="color: var(--dim); margin: -1rem 0 2rem; font-size: 0.95rem;">
-      LegionForge is a family of independent, composable projects for sovereign AI:
-      memory governance, local agents, voice interfaces, orchestration, diagnostics,
-      and security tooling. Use one piece, or wire the stack end-to-end.
+      LegionForge is focused on four projects: security for AI agents, voice for coding
+      agents, and sovereign personal memory. Earlier projects are on hold, and listed under
+      <a href="/archive/">archived projects</a>.
     </p>
 
     <div class="product-grid">
       {% for product in site.products %}
+        {% if product.featured %}
         <a class="product-card" href="/{{ product.id }}/">
           <span class="product-cat">{{ product.category }}</span>
           <h3>{{ product.name }}</h3>
           <p>{{ product.tagline }}</p>
         </a>
+        {% endif %}
       {% endfor %}
+      <div class="product-card">
+        <span class="product-cat">coming soon</span>
+        <h3>LFMMS</h3>
+        <p>LegionForge Memory Management Suite</p>
+      </div>
     </div>
   </div>
 </section>

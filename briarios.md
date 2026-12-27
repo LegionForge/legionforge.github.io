@@ -10,6 +10,7 @@ description: >-
 permalink: /briarios/
 category: orchestration
 product_id: briarios
+archived: true
 repo: Briarios
 ---
 

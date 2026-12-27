@@ -9,6 +9,7 @@ description: >-
 permalink: /llm-valet/
 category: tool
 product_id: llm-valet
+archived: true
 repo: llm-valet
 ---
 

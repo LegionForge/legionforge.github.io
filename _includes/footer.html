@@ -11,7 +11,6 @@
     <div class="footer-col">
       <h4>Core</h4>
       <ul>
-        <li><a href="/framework/">Framework</a></li>
         <li><a href="/guardian/">Guardian</a></li>
         <li><a href="/security/">Security</a></li>
       </ul>
@@ -21,7 +20,7 @@
       <h4>Products</h4>
       <ul>
         {% for product in site.products %}
-          {% if product.category != "core" %}
+          {% if product.category != "core" and product.status != "archived" %}
             <li><a href="/{{ product.id }}/">{{ product.name }}</a></li>
           {% endif %}
         {% endfor %}
@@ -34,6 +33,7 @@
         <li><a href="https://docs.legionforge.org/">Documentation</a></li>
         <li><a href="https://github.com/LegionForge">GitHub</a></li>
         <li><a href="/about/">About</a></li>
+        <li><a href="/archive/">Archived projects</a></li>
         <li><a href="/donations/">Donate</a></li>
         <li><a href="/contact/">Contact</a></li>
         <li><a href="/ai-disclosure/">AI disclosure</a></li>

@@ -22,6 +22,15 @@ layout: default
   </div>
 </section>
 
+{% if page.archived %}
+<div class="container container-narrow">
+  <p class="archive-banner">
+    <strong>Archived.</strong> This project is on hold and no longer actively maintained.
+    See <a href="/archive/">archived projects</a> for the full list.
+  </p>
+</div>
+{% endif %}
+
 <div class="container">
   {{ content }}
 </div>
@@ -31,7 +40,7 @@ layout: default
     <h2 class="section-title">Other LegionForge products</h2>
     <div class="product-grid product-grid-compact">
       {% for product in site.products %}
-        {% if product.id != page.product_id %}
+        {% if product.id != page.product_id and product.status != "archived" %}
           <a class="product-card" href="/{{ product.id }}/">
             <h3>{{ product.name }}</h3>
             <p>{{ product.tagline }}</p>

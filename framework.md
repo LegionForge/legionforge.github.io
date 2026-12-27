@@ -10,6 +10,7 @@ description: >-
 permalink: /framework/
 category: framework
 product_id: framework
+archived: true
 repo: LegionForge
 docs_path: framework
 ---
